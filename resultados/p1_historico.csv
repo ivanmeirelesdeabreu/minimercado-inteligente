@@ -1,0 +1,10 @@
+arquivo,real,previsto,score_pct,prateleira
+imagens/originais/coca_isolada.jpg,Coca-Cola,Coca-Cola,94.36,isolado
+imagens/originais/fanta_isolada.jpg,Fanta,Fanta,76,isolado
+imagens/originais/pepsi_isolada.jpg,Pepsi,Pepsi,97.65,isolado
+imagens/originais/sprite_isolada.jpg,Sprite,Sprite,99.95,isolado
+imagens/recortes/coca_contexto.jpg,Coca-Cola,Coca-Cola,97.26,A
+imagens/recortes/coca_prateleira_01.jpg,Coca-Cola,Coca-Cola,92.39,A
+imagens/recortes/fanta_prateleira_01.jpg,Fanta,Fanta,99.99,A
+imagens/recortes/pepsi_prateleira_01.jpg,Pepsi,Pepsi,94.54,A
+imagens/recortes/sprite_prateleira_01.jpg,Sprite,Sprite,99.99,A

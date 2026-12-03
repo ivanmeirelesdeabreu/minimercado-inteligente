@@ -1,0 +1,70 @@
+# ==========================================
+# Minimercado Inteligente - Projeto Integrador IV
+# ==========================================
+
+# Ambientes virtuais Python
+.venv/
+venv/
+env/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Banco de dados operacional
+banco/*.db
+banco/*.db-wal
+banco/*.db-shm
+banco/*.db-journal
+
+# Resultados operacionais temporarios
+resultados/novos_*.csv
+
+# Cache e modelos de inteligencia artificial
+.cache/
+cache/
+*.safetensors
+*.pt
+*.pth
+*.onnx
+
+# Credenciais e configuracoes privadas
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Arquivos compactados
+*.zip
+*.rar
+*.7z
+
+# Backups
+backup/
+backups/
+backup_*/
+*.bak
+
+# Arquivos temporarios
+*.tmp
+*.log
+
+# Configuracoes locais
+.vscode/
+.idea/
+
+# Arquivos do sistema operacional
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Oberon - Telemetria
+.oberon/

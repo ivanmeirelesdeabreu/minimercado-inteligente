@@ -1,0 +1,5 @@
+produto,n,acertos,softmax_medio_pct,anomalias
+Coca-Cola,10,10,95.53,0
+Fanta,10,10,99.97,10
+Pepsi,10,10,85.01,0
+Sprite,10,10,99.99,0
