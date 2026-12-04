@@ -21,13 +21,10 @@ with menu:
     if hasattr(st, 'popover'):
         with st.popover('☰ Menu', use_container_width=True):
             st.radio('Navegação', pages, key='pagina')
-            if st.button('Atualizar aplicação'):
-                st.rerun()
             st.caption('Sobre o projeto: CLIP zero-shot, SQLite e planograma. Professora Simone de Araújo Góes Assis.')
     else:
         st.selectbox('Menu', pages, key='pagina')
-        if st.button('Atualizar aplicação'):
-            st.rerun()
+
 products = catalog()
 mode = st.radio('Método CLIP', ['Prompt único (referência)', 'Múltiplos prompts (2.5)'], horizontal=True, index=1)
 used_prompts = ensemble_prompts(products) if mode.startswith('Múltiplos') else products
