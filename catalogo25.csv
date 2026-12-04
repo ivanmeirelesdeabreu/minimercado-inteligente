@@ -1,8 +1,8 @@
 ﻿nome;prompt;prateleira;imagem
-Coca-Cola;a photo of Coca-Cola soda can;A;01_coca_cola.jpg
-Pepsi;a photo of Pepsi soda can;A;02_pepsi.jpg
-Fanta;a photo of Fanta orange soda can;;03_fanta.jpg
-Sprite;a photo of Sprite soda can;A;04_sprite.jpg
+Coca-Cola;a photo of a Coca-Cola can;A;01_coca_cola.jpg
+Pepsi;a photo of a Pepsi can;A;02_pepsi.jpg
+Fanta;a photo of a Fanta can;;03_fanta.jpg
+Sprite;a photo of a Sprite can;A;04_sprite.jpg
 Guaraná Antarctica;a photo of Guarana Antarctica soda can;B;05_guarana.jpg
 Banana;a photo of yellow banana fruit;C;06_banana.jpg
 Maçã;a photo of apple fruit;C;07_maca.jpg
@@ -24,3 +24,4 @@ Feijão;a photo of bag of dry beans;F;22_feijao.jpg
 Açúcar;a photo of bag of sugar;F;23_acucar.jpg
 Macarrão;a photo of package of dry pasta;F;24_macarrao.jpg
 Farinha;a photo of bag of wheat flour;F;25_farinha.jpg
+Chinelo Havaianas;a photo of Havaianas rubber flip-flops;;

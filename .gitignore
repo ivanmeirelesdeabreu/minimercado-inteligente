@@ -68,3 +68,13 @@ Desktop.ini
 
 # Oberon - Telemetria
 .oberon/
+
+# Fotografias - redistribuicao pendente de verificacao
+/fotografias_75_produtos/imagens/
+/imagens/
+
+# Documentos academicos locais
+/docs/
+
+# Notebook historico preservado localmente
+/notebooks/reproducao_clip_historico.ipynb
